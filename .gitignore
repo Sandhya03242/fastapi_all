@@ -1,2 +1,10 @@
 fastapi-venv/
 .vercel
+data/
+going_modular_1/
+image/
+models/
+__pycache__/
+Hugging_Face/
+image/
+models/
